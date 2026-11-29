@@ -57,7 +57,7 @@ export const projectCards: ProjectCard[] = [
     id: "sirenbase",
     title: "Sirenbase",
     description:
-      "A mobile-first operations platform that digitizes daily workflows for coffee house staff, replacing paper-based inventory tracking, counting, and restocking systems with fast, accountable digital tools.",
+      "A mobile-first operations platform designed to replace paper-based inventory, counting, and restocking for coffee house staff with digital tools.",
     stack: [
       "Next.js",
       "TypeScript",

@@ -39,12 +39,15 @@ const Hero = () => {
           !fadeIn ? "opacity-0" : "opacity-100"
         }`}
       >
-        <h5 className="sm:text-xl text-gray-400 font-kodchasan">
-          Software Engineer
+        <h5 className="sm:text-lg text-gray-400 font-kodchasan -mb-0.5 sm:-mb-1">
+          Full-Stack Developer
         </h5>
-        <h1 className="lg:text-title sm:text-5xl text-4xl text-neutral-900 dark:text-neutral-200 mb-36">
+        <h1 className="lg:text-title sm:text-5xl text-4xl text-neutral-900 dark:text-neutral-200">
           John Penafiel
         </h1>
+        <p className="sm:text-lg text-sm text-gray-400 font-kodchasan mb-36">
+          I design the interfaces and build the workflows behind them.
+        </p>
       </div>
       <div className="lg:flex hidden items-top pt-10 text-lg font-normal text-gray-500">
         <div className="flex ml-[75.12%] w-px border-l border-gray-400 h-6 mr-4"></div>

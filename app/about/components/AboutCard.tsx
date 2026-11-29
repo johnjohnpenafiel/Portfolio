@@ -43,23 +43,33 @@ const AboutCard = ({ title, content, link, isOpen, onToggle }: Props) => {
               : "opacity-0 duration-300"
           }`}
         >
-          {link
-            ? content.split(link.label).map((part, i, arr) => (
-                <React.Fragment key={i}>
-                  {part}
-                  {i < arr.length - 1 && (
-                    <a
-                      href={link.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline underline-offset-4 hover:text-stone-900 dark:hover:text-white transition-colors"
-                    >
-                      {link.label}
-                    </a>
-                  )}
-                </React.Fragment>
-              ))
-            : content}
+          {content.split("\n\n").map((paragraph, p) => (
+            <React.Fragment key={p}>
+              {p > 0 && (
+                <>
+                  <br />
+                  <br />
+                </>
+              )}
+              {link
+                ? paragraph.split(link.label).map((part, i, arr) => (
+                    <React.Fragment key={i}>
+                      {part}
+                      {i < arr.length - 1 && (
+                        <a
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline underline-offset-4 hover:text-stone-900 dark:hover:text-white transition-colors"
+                        >
+                          {link.label}
+                        </a>
+                      )}
+                    </React.Fragment>
+                  ))
+                : paragraph}
+            </React.Fragment>
+          ))}
         </p>
       </div>
     </div>

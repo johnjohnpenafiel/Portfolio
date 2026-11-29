@@ -8,7 +8,6 @@ import { Analytics } from "@vercel/analytics/next";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import SpotifyPlayer from "@/components/SpotifyPlayer";
 
 const geistSans = localFont({
   src: "../public/fonts/GeistVF.woff",
@@ -53,7 +52,6 @@ export default function RootLayout({
             {children}
             <Analytics />
             <Footer />
-            <SpotifyPlayer />
           </Providers>
         </main>
       </body>

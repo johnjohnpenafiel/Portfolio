@@ -41,15 +41,15 @@ const Footer = () => {
               About me
             </h1>
             <p className="text-sm text-neutral-700 dark:text-neutral-200 text-pretty">
-              Precise and fast-learning software engineer with experience in
-              <b> Python</b>, <b> JavaScript</b>, <b> Typescript</b>,{" "}
-              <b> React</b>, <b> Next</b>, <b> Flask</b>, <b> SQL databases</b>,{" "}
-              <b> SQLAlchemy</b>, <b> APIs</b>, <b> AWS Cloud Services</b>,{" "}
-              <b> TailwindCss</b> and <b> MaterialUI</b>. Adept at designing,
-              developing, and troubleshooting full-stack applications, with a
-              focus on responsive design, data security, and scalable solutions.
-              Known for a blend of technical expertise, problem-solving skills,
-              and an adaptable mindset.
+              Before anything gets designed, I work out the path from problem to
+              solution. I build that path first, then shape the experience
+              around it, because how something feels to use is part of whether
+              it actually works. In film production, I learned that every great
+              idea needs a system strong enough to carry it. Now I build both. AI
+              handles more of the building every year, which makes judgment the
+              skill that matters. Mine comes from noticing patterns: most things
+              move in cycles, and knowing where you are in one tells you
+              what&apos;s likely to happen next.
             </p>
           </div>
           {/* PROFILE PICTURE */}

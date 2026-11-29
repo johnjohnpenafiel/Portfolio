@@ -18,10 +18,10 @@ This is a personal portfolio website built with Next.js 15 (App Router), React 1
 ### Key Directories
 
 - **app/**: Next.js App Router pages and layouts
-  - `layout.tsx`: Root layout with Navbar, Footer, SpotifyPlayer, and decorative grid lines
+  - `layout.tsx`: Root layout with Navbar, Footer, and decorative grid lines
   - `providers.tsx`: Theme provider using next-themes
   - `projects/[projectId]/`: Dynamic project detail pages
-- **components/**: Shared UI components (Hero, Navbar, Footer, ThemeSwitch, SpotifyPlayer)
+- **components/**: Shared UI components (Hero, Navbar, Footer, ThemeSwitch)
 - **hooks/**: Custom React hooks for intersection observer animations
 - **data/**: Static TypeScript data files for projects, about content, and resume
 
@@ -58,4 +58,3 @@ All portfolio content is static and stored in `/data` as typed TypeScript files:
 - All interactive components use `"use client"` directive
 - Next/Image used for optimized image loading
 - Navbar collapses to hamburger menu on mobile
-- SpotifyPlayer is fixed bottom-right with toggle visibility

@@ -28,12 +28,10 @@ const About = () => {
             John Penafiel
           </h1>
           <p className="pt-5 || text-gray-600 text-sm md:text-md font-light dark:text-neutral-100 text-pretty">
-            I&apos;m a Full Stack Software Engineer with a strong focus on
-            frontend development. Turning complex problems into seamless
-            experiences is what I care about most, and it&apos;s why I obsess over
-            design, structure, and usability. I want to bring the best of what
-            technology can do to everyone, not just the people already deep in
-            it.
+            I&apos;m a full-stack developer in New York. I build the logic and
+            workflow first, then design the interface around how people use it.
+            I&apos;m looking for a role on a team building with AI, where I can
+            ship features end to end and stay close to the people using them.
           </p>
         </div>
 
