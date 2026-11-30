@@ -45,7 +45,7 @@ const Hero = () => {
         <h1 className="lg:text-title sm:text-5xl text-4xl text-neutral-900 dark:text-neutral-200">
           John Penafiel
         </h1>
-        <p className="sm:text-lg text-sm text-gray-400 font-kodchasan mb-36">
+        <p className="text-[clamp(10px,2.75vw,14px)] sm:text-lg whitespace-nowrap text-gray-500 sm:text-gray-400 dark:text-gray-400 font-kodchasan mb-36">
           I design the interfaces and build the workflows behind them.
         </p>
       </div>

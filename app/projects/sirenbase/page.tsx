@@ -10,7 +10,7 @@ import RoadmapSection from "./components/RoadmapSection";
 export const metadata: Metadata = {
   title: "Sirenbase | John John's Portfolio",
   description:
-    "A digital operations platform built for a working coffeehouse — replacing fragmented daily workflows with fast, accountable digital operations.",
+    "A digital operations platform built for a working coffeehouse — designed to replace fragmented daily workflows with fast, accountable digital operations.",
 };
 
 export default function SirenbasePage() {

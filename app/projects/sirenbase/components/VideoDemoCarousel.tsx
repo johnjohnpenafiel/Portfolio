@@ -34,17 +34,8 @@ const VideoDemoCarousel = ({ cards }: VideoDemoCarouselProps) => {
     el.addEventListener("scroll", updateScrollButtons, { passive: true });
     updateScrollButtons();
 
-    // Prevent Lenis vertical scroll when user is scrolling horizontally
-    const handleWheel = (e: WheelEvent) => {
-      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
-        e.stopPropagation();
-      }
-    };
-    el.addEventListener("wheel", handleWheel);
-
     return () => {
       el.removeEventListener("scroll", updateScrollButtons);
-      el.removeEventListener("wheel", handleWheel);
     };
   }, [updateScrollButtons]);
 

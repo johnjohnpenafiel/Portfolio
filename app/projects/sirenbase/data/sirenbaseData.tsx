@@ -57,7 +57,7 @@ export const heroContent = {
   label: "Full-Stack Platform",
   title: "Sirenbase",
   subtitle:
-    "Built for a working coffeehouse, this modular platform replaces fragmented daily workflows with fast, accountable digital operations.",
+    "Built for a working coffeehouse, this modular platform is designed to replace fragmented daily workflows with fast, accountable digital operations.",
 };
 
 export const heroStats: HeroStat[] = [

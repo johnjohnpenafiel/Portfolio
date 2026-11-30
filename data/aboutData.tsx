@@ -25,6 +25,12 @@ export const aboutData: AboutData[] = [
   },
   {
     id: 3,
+    title: "Tools",
+    content:
+      "Languages and frameworks: TypeScript, JavaScript, Python, React, Next.js, Flask, FastAPI, PostgreSQL, SQLAlchemy, Tailwind CSS, Docker, GitHub Actions, AWS\n\nAI: Anthropic API, Perplexity, fal.ai, Higgsfield",
+  },
+  {
+    id: 4,
     title: "Things I love",
     content:
       "I'm drawn to anything that gets me outside and moving. Hiking, climbing, exploring new places. I like to challenge myself physically too, whether that's training for a marathon or just seeing what my body can do next. I make videos for myself, for friends, and for people who want to tell a story. If you're curious, some of my work lives here. I love discovering new movies and rewatching the ones that stuck with me. And honestly, I'm a sucker for long walks, cold weather, new tech devices, and I'm way too excited about tech glasses and robots.",

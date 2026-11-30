@@ -26,12 +26,12 @@ const ProblemSection = () => {
           {problemCards.map((card, i) => (
             <div
               key={card.title}
-              className={`border border-gray-200/80 dark:border-neutral-800/50 rounded-xl p-7 bg-neutral-200/10 dark:bg-[#1B1212]/25 backdrop-blur-xm transition-transform ease-in-out duration-1000 ${
+              className={`border border-gray-200/80 dark:border-neutral-800/50 rounded-xl p-7 bg-neutral-200/10 dark:bg-[#1B1212]/25 backdrop-blur-xm transition-transform ease-out duration-500 ${
                 hasBeenVisible
                   ? "translate-y-0"
-                  : "translate-y-40"
+                  : "translate-y-8"
               }`}
-              style={{ transitionDelay: `${300 + i * 150}ms` }}
+              style={{ transitionDelay: `${100 + i * 80}ms` }}
             >
               <div className="text-2xl mb-4 opacity-70">{card.icon}</div>
               <h3 className="text-base font-semibold text-stone-800 dark:text-neutral-200 mb-3">
