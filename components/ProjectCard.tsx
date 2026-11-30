@@ -130,7 +130,7 @@ const ProjectCard = ({
             <MobileTriple images={mobileImages} />
           ) : coverBackdrop ? (
             <div
-              className={`flex items-center justify-center w-full aspect-[1000/628] p-[5%] rounded-lg bg-gradient-to-b ${coverBackdrop}`}
+              className={`flex items-center justify-center w-full aspect-[1000/628] p-[5%] rounded-2xl bg-gradient-to-b ${coverBackdrop}`}
             >
               <Image
                 src={image}

@@ -12,7 +12,7 @@ interface MobileTripleProps {
 const MobileTriple = ({ images, className = "" }: MobileTripleProps) => {
   return (
     <div
-      className={`flex items-center justify-center gap-[3%] w-full aspect-[1000/628] p-[5%] rounded-lg bg-gradient-to-b from-slate-300 to-slate-400 ${className}`}
+      className={`flex items-center justify-center gap-[3%] w-full aspect-[1000/628] p-[5%] rounded-2xl bg-gradient-to-b from-slate-300 to-slate-400 ${className}`}
     >
       {images.map((src, index) => (
         <Image
