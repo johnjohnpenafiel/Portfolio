@@ -16,6 +16,7 @@ const ProjectSection = () => {
             stack={project.stack}
             image={project.imageCard}
             mobileImages={project.mobileImages}
+            coverBackdrop={project.coverBackdrop}
             duration={project.duration}
             links={project.links || []}
           />

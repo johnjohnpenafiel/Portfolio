@@ -22,6 +22,7 @@ interface Props {
   stack: string[];
   image: string;
   mobileImages?: string[];
+  coverBackdrop?: string;
   duration: string;
   links: Link[];
 }
@@ -33,6 +34,7 @@ const ProjectCard = ({
   stack,
   image,
   mobileImages,
+  coverBackdrop,
   duration,
   links,
 }: Props) => {
@@ -126,6 +128,18 @@ const ProjectCard = ({
         <CornerFrame className="w-full h-fit">
           {mobileImages ? (
             <MobileTriple images={mobileImages} />
+          ) : coverBackdrop ? (
+            <div
+              className={`flex items-center justify-center w-full aspect-[1000/628] p-[5%] rounded-lg bg-gradient-to-b ${coverBackdrop}`}
+            >
+              <Image
+                src={image}
+                width={1200}
+                height={760}
+                alt="Project Picture"
+                className="h-full w-auto max-w-full rounded-lg shadow-[0_8px_20px_rgba(28,25,23,0.22)]"
+              />
+            </div>
           ) : (
             <Image
               src={image}

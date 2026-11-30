@@ -7,17 +7,21 @@ interface MobileTripleProps {
   className?: string;
 }
 
+// Three phone screenshots on a shared backdrop, framed to the same
+// 1000x628 proportion as the single-image project covers.
 const MobileTriple = ({ images, className = "" }: MobileTripleProps) => {
   return (
-    <div className="flex gap-3 w-full">
+    <div
+      className={`flex items-center justify-center gap-[3%] w-full aspect-[1000/628] p-[5%] rounded-lg bg-gradient-to-b from-slate-300 to-slate-400 ${className}`}
+    >
       {images.map((src, index) => (
         <Image
           key={index}
           src={src}
           width={270}
-          height={480}
+          height={584}
           alt="Mobile screenshot"
-          className={`flex-1 min-w-0 h-auto rounded-lg ${className}`}
+          className="h-full w-auto rounded-[10px] md:rounded-xl shadow-[0_8px_20px_rgba(15,23,42,0.18)]"
         />
       ))}
     </div>

@@ -15,6 +15,7 @@ export interface ProjectCard {
   duration: string; // E.g., "Oct - Dec 2024"
   imageCard: string; // Path to the image
   mobileImages?: string[]; // If present, renders MobileTriple instead of single image
+  coverBackdrop?: string; // Tailwind gradient classes; frames the cover image on a backdrop
   href: string; // Link to the detailed project page
   links: ProjectCardLink[]; // Links for the project
   archived?: boolean; // Hidden from the site, kept for reference
@@ -40,6 +41,7 @@ export const projectCards: ProjectCard[] = [
     ],
     duration: "May - Jul 2026",
     imageCard: "/images/garageai/cover/garageai-cover.png",
+    coverBackdrop: "from-stone-200 to-stone-400",
     href: "/projects/garageai",
     links: [
       {
@@ -89,6 +91,7 @@ export const projectCards: ProjectCard[] = [
   // PARALLAX UI
   {
     id: "parallaxui",
+    archived: true,
     title: "ParallaxUI",
     description:
       "ParallaxUI lets users create customizable, multi-layer designs with parallax effects, and export the code for seamless integration.",
