@@ -55,9 +55,9 @@ const Footer = () => {
           {/* PROFILE PICTURE */}
           <div className="flex xl:w-2/6 items-center justify-center pt-3 mt-4 xl:mt-0">
             <Image
-              src="/images/ProfilePictureE.JPEG"
-              width={125}
-              height={125}
+              src="/images/profile-picture.jpg"
+              width={150}
+              height={150}
               alt="Profile Picture"
               className="rounded-full"
             />
