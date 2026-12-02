@@ -110,7 +110,7 @@ const Footer = () => {
       {/* ----- COPYWRITE SECTION ----- */}
       <div className="flex justify-center md:justify-start pb-4">
         <p className="flex mt-16 md:mx-14 mx-10 text-xm dark:text-neutral-100">
-          © 2025 John John Penafiel. All Rights Reserved. Build with Next.js,
+          © 2027 John John Penafiel. All Rights Reserved. Build with Next.js,
           Typescript, and TailwindCSS. 🛠️
         </p>
       </div>
