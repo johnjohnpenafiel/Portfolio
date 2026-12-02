@@ -129,15 +129,19 @@ const ProjectCard = ({
           {mobileImages ? (
             <MobileTriple images={mobileImages} />
           ) : coverBackdrop ? (
-            <div
-              className={`flex items-center justify-center w-full aspect-[1000/628] p-[5%] rounded-2xl bg-gradient-to-b ${coverBackdrop}`}
-            >
+            <div className="relative flex items-center justify-center w-full aspect-[1000/628] p-[5%]">
+              {/* Backdrop inset evenly (see MobileTriple) so it sits closer
+                  to the cover without changing the cover's size */}
+              <div
+                aria-hidden
+                className={`absolute inset-x-[2%] inset-y-[3.185%] rounded-2xl bg-gradient-to-b ${coverBackdrop}`}
+              />
               <Image
                 src={image}
                 width={1200}
                 height={760}
                 alt="Project Picture"
-                className="h-full w-auto max-w-full rounded-lg shadow-[0_8px_20px_rgba(28,25,23,0.22)]"
+                className="relative h-full w-auto max-w-full rounded-lg shadow-[0_8px_20px_rgba(28,25,23,0.22)]"
               />
             </div>
           ) : (
