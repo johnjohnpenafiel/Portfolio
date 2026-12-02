@@ -37,9 +37,17 @@ const config: Config = {
           "50%": { height: "100%", opacity: "1" },
           "100%": { height: "100%", opacity: "0" },
         },
+        // Same draw-down and fade as `beam` (0.75s + 0.75s), then rests
+        // for the remainder of the 16s cycle before pulsing again.
+        beamPulse: {
+          "0%": { height: "0%", opacity: "1" },
+          "4.6875%": { height: "100%", opacity: "1" },
+          "9.375%, 100%": { height: "100%", opacity: "0" },
+        },
       },
       animation: {
         beam: "beam 1.5s ease-out forwards",
+        "beam-pulse": "beamPulse 16s ease-out infinite",
       },
       scrollbar: {
         none: {
